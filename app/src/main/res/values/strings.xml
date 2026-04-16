@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">GabrielFormativa</string>
+    <string-array name="categorias_arrays">
+        <item>Deportes</item>
+        <item>Música</item>
+        <item>Cine</item>
+    </string-array>
+</resources>
